@@ -1,6 +1,6 @@
 # React Form Sync
 
-[Live demo](https://react-form-sync-lab.yanton.chatgpt.site/) · [По-русски](README.ru.md) · [Examples](examples/) · [Contributing](CONTRIBUTING.md)
+[Live demo](https://react-form-sync-lab.yanton.chatgpt.site/) · [По-русски](README.ru.md) · [Examples](https://github.com/AntonRychagov/react-form-sync/tree/main/examples) · [Contributing](https://github.com/AntonRychagov/react-form-sync/blob/main/CONTRIBUTING.md) · [Report an issue](https://github.com/AntonRychagov/react-form-sync/issues/new?template=feedback.yml)
 
 A customer starts typing in a page form, opens a modal, and submits there. Both views should show the same values, validation errors and receipt. During a slow request, a click in either place should reuse the pending submission.
 
@@ -57,7 +57,7 @@ export function Contact({ portal }: { portal: Element }) {
 }
 ```
 
-Supply a mounted DOM node outside the first form and your own endpoint. For individually mounted views, pass the same store as a prop and call the hook in each view. [Phone and portal](examples/phone-portal.tsx) and [React Hook Form](examples/react-hook-form.tsx) show complete components.
+Supply a mounted DOM node outside the first form and your own endpoint. For individually mounted views, pass the same store as a prop and call the hook in each view. [Phone and portal](https://github.com/AntonRychagov/react-form-sync/blob/main/examples/phone-portal.tsx) and [React Hook Form](https://github.com/AntonRychagov/react-form-sync/blob/main/examples/react-hook-form.tsx) show complete components.
 
 ## API
 

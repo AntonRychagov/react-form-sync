@@ -220,6 +220,8 @@ input[aria-invalid=true]:focus { box-shadow: 0 0 0 3px #cf476316; }
 .section { margin-top: 90px; }
 .section h2 { font-size: clamp(1.75rem, 3vw, 2.45rem); letter-spacing: -.052em; font-weight: 790; line-height: 1.2; }
 .intro { margin-top: 12px; }
+.project-link { color: #1740c9; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+.project-link:hover { color: #09288d; }
 .downloads { margin-top: 21px; }
 .assets, .command { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .assets code { color: #53647b; font-size: .79rem; }

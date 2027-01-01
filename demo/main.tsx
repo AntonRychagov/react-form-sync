@@ -6,6 +6,7 @@ import { copy, example, type Labels, type Language } from './content';
 import './styles.css';
 
 const hosted = Boolean(document.querySelector('meta[name="feedback-api"]'));
+const repository = 'https://github.com/AntonRychagov/react-form-sync';
 const installCommand = 'npm install ./react-form-sync-0.1.0.tgz';
 
 const icons = {
@@ -252,7 +253,10 @@ function Source({ labels }: { labels: Labels }) {
   return (
     <section className="section" id="code" aria-labelledby="code-title">
       <h2 id="code-title">{labels.sourceHeading}</h2>
-      <p className="intro">{labels.sourceIntro}</p>
+      <p className="intro">
+        {labels.sourceIntro}{' '}
+        <a className="project-link" href={repository} target="_blank" rel="noopener noreferrer">{labels.viewCode}</a>
+      </p>
       {hosted && (
         <div className="downloads">
           <div className="assets">
@@ -349,20 +353,24 @@ function Feedback({ labels }: { labels: Labels }) {
     <section className="section feedback" id="feedback" aria-labelledby="feedback-title">
       <div>
         <h2 id="feedback-title">{labels.reviewHeading}</h2>
-        {hosted ? <Vote labels={labels}/> : <p className="intro">{labels.action}</p>}
+        {hosted && <Vote labels={labels}/>}
       </div>
       <div className="draft" role="group" aria-label={labels.draft}>
         <label htmlFor="feedback-text">{labels.notes}</label>
         <textarea id="feedback-text" rows={4} maxLength={4000} value={message} placeholder={labels.placeholder}
           onChange={event => setMessage(event.target.value)} aria-describedby="privacy"/>
         <p id="privacy" className="note">{labels.privacy}</p>
-        {hosted && <p className="note">{labels.action}</p>}
         <div className="draft-actions">
           <CopyButton key={report} value={report} labels={labels}/>
           <button type="button" className="button secondary" onClick={download} disabled={!report}>
             <Icon name="save" size={17}/>{labels.save}
           </button>
         </div>
+        <p className="note">
+          {labels.action}{' '}
+          <a className="project-link" href={repository + '/issues/new?template=feedback.yml'}
+            target="_blank" rel="noopener noreferrer">{labels.openIssue}</a>
+        </p>
       </div>
     </section>
   );

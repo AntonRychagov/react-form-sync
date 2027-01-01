@@ -1,6 +1,6 @@
 # React Form Sync
 
-[Попробовать демо](https://react-form-sync-lab.yanton.chatgpt.site/) · [English](README.md) · [Примеры](examples/)
+[Попробовать демо](https://react-form-sync-lab.yanton.chatgpt.site/) · [English](README.md) · [Примеры](https://github.com/AntonRychagov/react-form-sync/tree/main/examples) · [Оставить отзыв](https://github.com/AntonRychagov/react-form-sync/issues/new?template=feedback.yml)
 
 Посетитель вводит телефон в баннере, открывает всплывающее окно и продолжает ввод там. Обе формы видят одинаковые значения, ошибки и результат. Если нажать отправку в обеих формах, пока запрос идёт, обработчик вызовется один раз.
 
@@ -83,6 +83,6 @@ export function Callback({ target }: { target: Element }) {
 - `npm run demo` запускает локальную страницу. Для отдельного HTML используйте `npm run demo:build`.
 - `npm run check` дополнительно проверяет установку архива, ESM, CommonJS и типы из обеих точек входа.
 
-Готовые примеры с [порталом](examples/phone-portal.tsx) и [React Hook Form](examples/react-hook-form.tsx). Данные тестовой формы остаются в браузере. В размещённой версии можно отдельно отправить оценку. Текст отзыва копируется или скачивается локально.
+Готовые примеры с [порталом](https://github.com/AntonRychagov/react-form-sync/blob/main/examples/phone-portal.tsx) и [React Hook Form](https://github.com/AntonRychagov/react-form-sync/blob/main/examples/react-hook-form.tsx). Данные тестовой формы остаются в браузере. В размещённой версии можно отдельно отправить оценку. Текст отзыва копируется или скачивается локально.
 
 Автор — [Антон Рычагов](https://github.com/AntonRychagov). [Лицензия MIT](LICENSE).
