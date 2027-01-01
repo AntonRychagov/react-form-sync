@@ -1,0 +1,36 @@
+name: Field report
+description: Share a use case, a bug or an integration question.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: Please use synthetic values only. Remove credentials, phone numbers, emails and production logs.
+  - type: input
+    id: version
+    attributes:
+      label: Library version, React version and browser
+      placeholder: "0.1.0, React 19, Chrome"
+    validations:
+      required: true
+  - type: dropdown
+    id: context
+    attributes:
+      label: Where did you try it?
+      options:
+        - Interactive demo
+        - Local sandbox
+        - Application integration
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you try and what happened?
+      description: Include expected behavior and, if possible, a minimal reproduction with dummy data.
+    validations:
+      required: true
+  - type: input
+    id: example
+    attributes:
+      label: Optional public example URL
+      description: Only link to a project you have permission to share.
